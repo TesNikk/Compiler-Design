@@ -1,0 +1,18 @@
+In line no 4, Inserting p with type INT_TYPE in symbol table.
+In line no 5, Inserting q with type INT_TYPE in symbol table.
+
+Parsing finished successfully!
+
+=================================
+INTERMEDIATE CODE (Three-Address Code)
+=================================
+  0: start              -1
+  1: ld_int             15
+  2: store               0
+  3: ld_var              0
+  4: ld_int             25
+  5: add                -1
+  6: store               1
+  7: print_int_value     1
+  8: halt               -1
+=================================

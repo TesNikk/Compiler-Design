@@ -1,0 +1,9 @@
+In line no 4, Inserting p with type INT_TYPE in symbol table.
+In line no 5, Inserting q with type INT_TYPE in symbol table.
+Assignment to variable p at address 0
+Assignment to variable q at address 1
+Print variable q at address 1
+
+=================================
+Parsing finished successfully!
+=================================

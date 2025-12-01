@@ -1,0 +1,12 @@
+SUB main()
+suru
+
+    INT --> p
+    INT --> q
+
+    p soman 15
+    q soman p jog 25
+
+    print <-- q
+
+sesh
